@@ -25,13 +25,15 @@ export const metadata: Metadata = {
     template: "%s | GAM SARL",
   },
   description:
-    "GAM SARL, entreprise de BTP au RD Congo. Construction, marquage routier, balisage, signalisation et aménagement urbain.",
+    "GAM SARL, entreprise de BTP en RD Congo. Marquage routier, signalisation, gestion de parkings, voiries, énergie et numérique.",
   keywords: [
     "BTP Congo",
-    "construction Kinshasa",
-    "signalisation routière",
-    "marquage routier",
-    "aménagement urbain",
+    "marquage routier Kinshasa",
+    "signalisation routière RDC",
+    "gestion parkings",
+    "voiries Congo",
+    "énergie éclairage public",
+    "numérique infrastructures",
     "GAM SARL",
   ],
 };

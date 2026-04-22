@@ -31,10 +31,10 @@ export default function MentionsLegales() {
                 le numéro [numéro RCCM].
               </p>
               <ul className="text-gray-500 mt-4 space-y-2">
-                <li><strong>Siège social :</strong> Kinshasa, République Démocratique du Congo</li>
-                <li><strong>Téléphone :</strong> +243 06 XXX XX XX</li>
-                <li><strong>Email :</strong> contact@gam-sarl.cg</li>
-                <li><strong>Directeur de la publication :</strong> [Nom du directeur]</li>
+                <li><strong>Siège social :</strong> Avenue du 24 Novembre, Kinshasa, RDC</li>
+                <li><strong>Téléphone :</strong> +243 848 806 963</li>
+                <li><strong>Email :</strong> groupeabili@gmail.com</li>
+                <li><strong>Directeur de la publication :</strong> Caleb ABILI</li>
               </ul>
             </div>
 

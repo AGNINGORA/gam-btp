@@ -8,31 +8,31 @@ import ScrollReveal from "@/components/ScrollReveal";
 import { services } from "@/data/site-data";
 
 const activityDetails: Record<string, { intro: string; features: string[]; process: string[] }> = {
-  "construction": {
-    intro: "GAM SARL réalise des projets de construction et de génie civil d'envergure : bâtiments, ponts, routes, ouvrages d'art et infrastructures publiques. Notre expertise technique et notre rigueur nous permettent de livrer des ouvrages durables et conformes aux normes internationales.",
+  "marquage-routier": {
+    intro: "GAM SARL est spécialisée dans l'application de marquages au sol durables et visibles, essentiels pour la sécurité routière et la fluidité du trafic. Nous intervenons pour les clients privés et publics sur tout le territoire de la RDC.",
     features: [
-      "Construction de bâtiments résidentiels et commerciaux",
-      "Ouvrages d'art : ponts, viaducs, dalots",
-      "Terrassement et VRD",
-      "Fondations profondes et spéciales",
-      "Réhabilitation et rénovation de bâtiments",
-      "Génie civil industriel",
+      "Marquage thermoplastique longue durée",
+      "Peinture routière haute performance",
+      "Marquage de passages piétons",
+      "Lignes de rive et axes médians",
+      "Marquage de parkings et zones de stationnement",
+      "Produits rétroréfléchissants",
     ],
-    process: ["Études et conception", "Préparation du chantier", "Réalisation des travaux", "Contrôle qualité", "Livraison et réception"],
+    process: ["Diagnostic de l'existant", "Préparation des surfaces", "Application du marquage", "Contrôle de conformité", "Garantie et maintenance"],
   },
-  "balisage-chantier": {
-    intro: "La sécurité sur chantier est une priorité. GAM SARL met en place des dispositifs de balisage complets pour protéger les travailleurs et les usagers de la route pendant les travaux.",
+  "signalisation": {
+    intro: "Nous assurons la fourniture, l'installation et la maintenance de l'ensemble des équipements de signalisation routière verticale et horizontale pour sécuriser les routes de la RDC.",
     features: [
-      "Signalisation temporaire de chantier",
-      "Installation de barrières et cônes",
-      "Balisage lumineux et réfléchissant",
-      "Plans de déviation et de circulation",
-      "Sécurisation des zones de travaux",
-      "Maintenance du balisage pendant toute la durée du chantier",
+      "Panneaux de signalisation verticale",
+      "Feux tricolores et de signalisation",
+      "Mobilier urbain de signalisation",
+      "Glissières de sécurité",
+      "Portiques et potences",
+      "Signalisation directionnelle",
     ],
-    process: ["Analyse des risques", "Conception du plan de balisage", "Installation", "Surveillance continue", "Démontage et remise en état"],
+    process: ["Audit de signalisation", "Études et plans", "Fabrication/Fourniture", "Installation", "Maintenance périodique"],
   },
-  "gestion-parking": {
+  "gestion-parkings": {
     intro: "De la conception à la gestion quotidienne, GAM SARL propose des solutions complètes pour les parkings publics et privés, alliant fonctionnalité, sécurité et esthétique.",
     features: [
       "Conception et construction de parkings",
@@ -44,41 +44,41 @@ const activityDetails: Record<string, { intro: string; features: string[]; proce
     ],
     process: ["Étude de faisabilité", "Conception architecturale", "Construction", "Installation des équipements", "Mise en exploitation"],
   },
-  "marquage-routier": {
-    intro: "GAM SARL est spécialisée dans l'application de marquages au sol durables et visibles, essentiels pour la sécurité routière et la fluidité du trafic.",
+  "voiries": {
+    intro: "GAM SARL prend en charge la construction et la réhabilitation de routes, l'aménagement de carrefours et les ouvrages de voirie. Des infrastructures routières durables pour le développement de la RDC.",
     features: [
-      "Marquage thermoplastique",
-      "Peinture routière haute performance",
-      "Marquage de passages piétons",
-      "Lignes de rive et axes médians",
-      "Marquage de parkings et zones de stationnement",
-      "Produits rétroréfléchissants",
+      "Construction de routes neuves",
+      "Réhabilitation de chaussées",
+      "Aménagement de carrefours et ronds-points",
+      "Terrassement et VRD",
+      "Ouvrages d'art : ponts, dalots",
+      "Assainissement et drainage routier",
     ],
-    process: ["Diagnostic de l'existant", "Préparation des surfaces", "Application du marquage", "Contrôle de conformité", "Garantie et maintenance"],
+    process: ["Études techniques", "Terrassement et préparation", "Réalisation des travaux", "Contrôle qualité", "Livraison et réception"],
   },
-  "signalisation": {
-    intro: "Nous assurons la fourniture, l'installation et la maintenance de l'ensemble des équipements de signalisation routière verticale et horizontale.",
+  "energie": {
+    intro: "GAM SARL intervient dans l'éclairage public, les installations électriques et le déploiement de fibre optique. Nous accompagnons les collectivités et entreprises dans la modernisation de leurs infrastructures énergétiques.",
     features: [
-      "Panneaux de signalisation verticale",
-      "Feux tricolores et de signalisation",
-      "Mobilier urbain de signalisation",
-      "Glissières de sécurité",
-      "Portiques et potences",
-      "Signalisation directionnelle",
+      "Éclairage public LED et solaire",
+      "Installations électriques BT/MT",
+      "Déploiement de fibre optique",
+      "Réseaux d'énergie renouvelable",
+      "Maintenance des équipements électriques",
+      "Études et dimensionnement énergétique",
     ],
-    process: ["Audit de signalisation", "Études et plans", "Fabrication/Fourniture", "Installation", "Maintenance périodique"],
+    process: ["Étude de faisabilité", "Conception et dimensionnement", "Installation", "Mise en service", "Maintenance et suivi"],
   },
-  "amenagement-urbain": {
-    intro: "GAM SARL conçoit et réalise des espaces publics fonctionnels et esthétiques, contribuant à l'amélioration du cadre de vie urbain au Congo.",
+  "numerique": {
+    intro: "GAM SARL développe des solutions digitales pour les infrastructures : systèmes intelligents de gestion du trafic, supervision connectée et outils numériques de planification.",
     features: [
-      "Aménagement de places publiques",
-      "Création d'espaces verts",
-      "Mobilier urbain",
-      "Éclairage public",
-      "Trottoirs et voies piétonnes",
-      "Aires de jeux et espaces de loisirs",
+      "Systèmes intelligents de gestion du trafic",
+      "Supervision et monitoring connecté",
+      "Outils numériques de planification de projets",
+      "Solutions de suivi de chantier en temps réel",
+      "Intégration IoT pour infrastructures",
+      "Applications métier sur mesure",
     ],
-    process: ["Diagnostic urbain", "Conception paysagère", "Travaux d'aménagement", "Plantation et finitions", "Entretien initial"],
+    process: ["Analyse des besoins", "Conception de la solution", "Développement et intégration", "Tests et validation", "Déploiement et formation"],
   },
 };
 
